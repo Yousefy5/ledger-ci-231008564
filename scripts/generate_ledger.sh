@@ -80,4 +80,3 @@ for category in "${!cat_tx[@]}"; do
 
 done | sort
 echo
-CARD_NUMBER=4111-2222-3333-4444
